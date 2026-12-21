@@ -11,17 +11,19 @@ There are two versions:
 
 Written in **C**, **without the STM32 HAL**: the GPIO driver writes directly to the microcontroller registers (`RCC->AHB1ENR`, `GPIOx->MODER`, `GPIOx->BSRR`, `GPIOx->IDR`).
 
-University project (embedded interfaces course). The teacher gave the general idea for v2, and I wrote the code., built with **Keil µVision** for an **STM32F407VG**.
+University project (embedded interfaces course), built with **Keil µVision** for an **STM32F407VG**. For v2, the teacher gave the general idea and I wrote the code.
 
 ## How to use it
 
-The user button (PA0) controls everything:
+The user button (PA0) controls everything. In v1:
 
 | Press | Action |
 |---|---|
 | 1st | Start |
 | 2nd | Stop (the time stays on the display) |
 | 3rd | Reset to `00.00` |
+
+In v2, each press moves to the next state: display off → counting → pause → reset → display off.
 
 ## How it works
 
